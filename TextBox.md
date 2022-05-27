@@ -10,7 +10,7 @@ Textboxes have `x`, `y`, `w`, `h`, `padding`, `fSize`, `name`, and `text`
 * `name` is useful for getting a reference to the element later on in the code and can be used for checking values
 * `text` is simply what the textbox says
 
-The Textbox has only one function, and that is the `Setup()` function (Not used by the person handling the UIManager, the UIManager will automatically call that function by itself).
+The TextBox has only one function, and that is the `Setup()` function (Not used by the person handling the UIManager, the UIManager will automatically call that function by itself).
 
 An example of getting a reference would be as so:
 
