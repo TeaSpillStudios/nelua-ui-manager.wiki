@@ -35,3 +35,4 @@ UIManager:AddElement("TextBox", "Demo Textbox", 16, 16, 4, 66, "This is a textbo
 * `"66"` Is the font size, this is how big the text will be, the border of the element will adapt to what the font size is,
 * `"This is a textbox!"` Is the text itself, this will simply say that text on the screen.
 
+More in depth information (such as why you want an element name) is in the other files in the Wiki, please locate them on the right if you would like to find out what they do.
