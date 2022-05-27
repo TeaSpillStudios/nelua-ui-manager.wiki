@@ -28,7 +28,7 @@ You will also want to make some elements such as a textbox this is down as follo
 UIManager:AddElement("TextBox", "Demo Textbox", 16, 16, 4, 66, "This is a textbox!")
 ```
 
-`"TextBox"` Tells the UIManager you want to make the type TextBox,
+`"TextBox"` Tells the UIManager you want to make the type TextBox,\n
 `"Demo TextBox"` Can be used for a search operation later on in the code, it is the name of the element (further explained later on),
 `"16, 16"` Is the X and Y coordinates, this is for positioning the elementm
 `"4"` Is the padding for the element (It can typically be ignored),
