@@ -42,4 +42,4 @@ This code will output `A textbox!` ever frame in the console.
 
 ## A quick note
 
-Please  keep in mind, a TextBox will not explicitly need `UIManager:UpdateElements()` to ever be run, as they are static elements and are not live, however, a Button will require `UIManager:UpdateElements()`
+Please keep in mind, a TextBox will **not** explicitly need `UIManager:UpdateElements()` to ever be run, as they are static elements and are not live, however, a Button will require `UIManager:UpdateElements()`
